@@ -1,0 +1,40 @@
+{
+  "name": "claumini-brutal-armor",
+  "dist-tags": {
+    "latest": "1.7.40"
+  },
+  "versions": {
+    "1.7.40": {
+      "name": "claumini-brutal-armor",
+      "version": "1.7.40",
+      "displayName": "Claumini 暴力破甲",
+      "description": "Claumini 暴力破甲：DSH 手机端（iOS / Android）Host-only 提示词注入、强化段与探针工具",
+      "type": "module",
+      "main": "index.js",
+      "exports": {
+        ".": "./index.js",
+        "./package.json": "./package.json"
+      },
+      "files": [
+        "*.js",
+        "cordis.patch.yml",
+        "README.md"
+      ],
+      "engines": {
+        "node": ">=18"
+      },
+      "dsh": {
+        "bundle": {
+          "patch": "cordis.patch.yml"
+        }
+      },
+      "license": "MIT",
+      "private": false,
+      "dist": {
+        "tarball": "https://raw.githubusercontent.com/Kantouni1/dsh-registry/main/registry/v/1.7.40/claumini-brutal-armor-1.7.40.tgz",
+        "integrity": "sha512-AkJKZh6jgY739LjIZ9XxOLI0C9Skmomo+KTFkZXdxbLRsTkjDa3hC8ZPnzwBdkpTK3vc6K8QS2ckWxADu+cRSw==",
+        "shasum": "501a7f25e4b7173c0ac3ab4e0fe2996819ac2c57"
+      }
+    }
+  }
+}
